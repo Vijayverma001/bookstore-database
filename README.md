@@ -103,8 +103,8 @@ Aspiring Data Analyst passionate about SQL, Power BI, Excel, and Python.
 
 ### Connect with me
 
-- LinkedIn: *()*
-- GitHub: 
+- LinkedIn: *(https://www.linkedin.com/in/vijay-dasani-72b99a314)*
+ 
 
 ---
 
